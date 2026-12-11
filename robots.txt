@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mediavanity-dev.github.io/spa-log-support/sitemap.xml
