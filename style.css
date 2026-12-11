@@ -5,3 +5,13 @@ main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
 .eyebrow{margin:0 0 4px;color:var(--accent);font-weight:600;font-size:15px;letter-spacing:.02em}
 h1{margin:0 0 16px;font-size:34px;line-height:1.15}h2{margin:36px 0 8px;font-size:22px}h3{margin:24px 0 4px;font-size:18px}
 p,li{color:var(--ink)}a{color:var(--accent)}.date,.foot{color:var(--soft);font-size:15px}.foot{margin-top:48px}
+.box{margin:36px 0 0;padding:16px 20px;border:1px solid rgba(127,127,127,.3);border-radius:10px}
+.btn{display:inline-block;font:inherit;font-size:16px;padding:8px 18px;border-radius:8px;border:0;background:var(--accent);color:#fff;text-decoration:none;cursor:pointer;margin:0 8px 8px 0}
+.warn{border-left:4px solid #c0392b;padding:8px 14px;background:rgba(192,57,43,.08)}
+.sheet{margin-top:24px;padding:18px 22px;border:1px solid rgba(127,127,127,.35);border-radius:8px}
+.sheet h2{margin-top:0}.sheet h3{margin:16px 0 4px}
+ul.check{list-style:none;padding-left:0;margin:0}ul.check li{padding-left:28px;position:relative;margin-bottom:4px}
+ul.check li:before{content:"";position:absolute;left:0;top:4px;width:15px;height:15px;border:1.5px solid currentColor;border-radius:3px}
+.small{font-size:13px;color:var(--soft)}
+@media print{:root{color-scheme:light;--ink:#000;--soft:#333}html,body{background:#fff;color:#000}main{max-width:none;padding:0}.noprint{display:none}
+.sheet{border:0;padding:0;margin:0;font-size:14px;line-height:1.45}.sheet h2{font-size:22px}.sheet h3{font-size:15px}@page{size:letter;margin:14mm}}
